@@ -11,6 +11,9 @@ sites:
   - name: app.filmbasar.com
     url: https://app.filmbasar.com
     type: globalping
+  - name: dl.filmbasar.com
+    url: https://dl.filmbasar.com
+    type: globalping
 
 status-website:
   name: Status
